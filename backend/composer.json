@@ -1,0 +1,13 @@
+{
+    "name": "gcnam/rates-api",
+    "description": "Rates API for GCNAM Assignment",
+    "type": "project",
+    "require": {
+        "php": "^8.1 || ^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "RatesAPI\\": "api/"
+        }
+    }
+}

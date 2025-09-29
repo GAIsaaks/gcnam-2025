@@ -1,0 +1,66 @@
+# Dependencies
+backend/vendor/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files (never commit secrets!)
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Runtime data
+logs/
+*.log
+
+# Cache
+.cache/
+backend/.cache/
+frontend/.cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Local configuration overrides
+config.local.php
+settings.local.php
+
+# Composer files (except composer.json and composer.lock)
+composer.phar
+/composer.lock
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+
+# Session files
+*sess_*
+
+# Database files
+*.sqlite
+*.db
+
+# Build artifacts
+/dist/
+/build/
